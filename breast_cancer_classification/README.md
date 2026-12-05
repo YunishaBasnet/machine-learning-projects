@@ -1,52 +1,90 @@
-# Machine Learning Projects
+# Breast Cancer Classification Using KNN
 
-A collection of machine learning projects demonstrating data preprocessing, exploratory data analysis, supervised learning, cross-validation, hyperparameter optimization, and model evaluation using Python and scikit-learn.
+## Project Overview
 
-## Projects
+This project implements a supervised machine learning model using the K-Nearest Neighbors (KNN) algorithm to classify breast tumors as malignant or benign based on numerical diagnostic features.
 
-### 1. Breast Cancer Classification
+The project demonstrates an end-to-end machine learning workflow, including exploratory data analysis, feature standardization, model training, hyperparameter optimization, and performance evaluation.
 
-A supervised machine learning project focused on classifying breast tumors as malignant or benign using diagnostic features.
+## Dataset
 
-**Key skills demonstrated:**
+| Characteristic | Description |
+|---|---|
+| Total samples | 569 |
+| Input features | 30 |
+| Target classes | Malignant and Benign |
+| Benign samples | 357 |
+| Malignant samples | 212 |
+| Missing values | 0 |
+| Duplicate records | 0 |
+| Training samples | 455 |
+| Testing samples | 114 |
 
-- Exploratory data analysis
-- Data preprocessing
-- Binary classification
-- Model training and evaluation
-- Classification performance analysis
+Dataset source: [Wisconsin Diagnostic Breast Cancer Dataset](https://archive.ics.uci.edu/dataset/17/breast+cancer+wisconsin+diagnostic)
 
-[View Breast Cancer Classification Project](https://github.com/YunishaBasnet/machine-learning-projects/tree/main/breast_cancer_classification)
+## Methodology
 
-### 2. Handwritten Digit Recognition Using SVM
+1. Data loading and quality assessment
+2. Exploratory data analysis
+3. Data visualization and correlation analysis
+4. Stratified 80/20 train-test split
+5. Feature standardization using StandardScaler
+6. Baseline KNN model training
+7. Five-fold stratified cross-validation
+8. Hyperparameter tuning using GridSearchCV
+9. Final model evaluation and error analysis
 
-A multiclass classification project that recognizes handwritten digits from 0 to 9 using Support Vector Machines (SVM).
-
-The project uses 1,797 samples with 64 pixel-based features and implements feature scaling, stratified train-test splitting, five-fold cross-validation, and hyperparameter tuning using GridSearchCV.
-
-**Model performance:**
+## Model Performance
 
 | Metric | Result |
 |---|---:|
-| Baseline CV Accuracy | 98.12% |
-| Tuned CV Accuracy | 98.19% |
-| Final Test Accuracy | 97.50% |
-| Weighted Precision | 97.59% |
-| Weighted Recall | 97.50% |
-| Weighted F1-Score | 97.49% |
-| Correct Predictions | 351 / 360 |
+| Baseline CV Accuracy | 96.26% |
+| Tuned CV Accuracy | 97.14% |
+| Final Test Accuracy | 96.49% |
+| Malignant Precision | 97.50% |
+| Malignant Recall | 92.86% |
+| Malignant F1-Score | 95.12% |
+| Benign Recall | 98.61% |
+| ROC-AUC | 0.9714 |
+| Correct Predictions | 110/114 |
+| Incorrect Predictions | 4/114 |
 
-**Key skills demonstrated:**
+## Best Hyperparameters
 
-- Multiclass classification
-- Support Vector Machines
-- Feature standardization
-- Machine learning pipelines
-- Hyperparameter optimization
-- Confusion matrix analysis
-- Misclassification analysis
+| Parameter | Value |
+|---|---|
+| Algorithm | K-Nearest Neighbors |
+| Number of neighbors | 3 |
+| Distance metric | Manhattan |
+| Weights | Uniform |
+| Hyperparameter combinations evaluated | 44 |
 
-[View Handwritten Digit Recognition Project](https://github.com/YunishaBasnet/machine-learning-projects/tree/main/handwritten-digit-recognition)
+## Confusion Matrix
+
+| Actual / Predicted | Malignant | Benign |
+|---|---:|---:|
+| Malignant | 39 | 3 |
+| Benign | 1 | 71 |
+
+## Key Findings
+
+- Mean radius, perimeter, and area exhibit strong positive correlations.
+- Feature standardization is important because KNN relies on distance calculations.
+- Hyperparameter tuning improved cross-validation accuracy by 0.88 percentage points.
+- The optimized model correctly classified 110 out of 114 test samples.
+- Three malignant cases were incorrectly classified as benign, highlighting the importance of evaluating recall alongside accuracy.
+
+## Visualizations
+
+The notebook includes:
+
+- Target class distribution
+- Feature correlation heatmap
+- Feature relationship scatter plot
+- Cross-validation accuracy chart
+- Baseline versus tuned model comparison
+- Confusion matrix
+- ROC curve
 
 ## Technologies Used
 
@@ -54,51 +92,49 @@ The project uses 1,797 samples with 64 pixel-based features and implements featu
 - Pandas
 - NumPy
 - Matplotlib
+- Seaborn
 - Scikit-learn
 - Jupyter Notebook
 - Google Colab
 
-## Repository Structure
+## Project Files
 
-```text
-machine-learning-projects/
-├── breast_cancer_classification/
-│   ├── breast_cancer_classification.ipynb
-│   ├── cancer.csv
-│   └── README.md
-├── handwritten-digit-recognition/
-│   ├── handwritten_digit_recognition.ipynb
-│   ├── digits.csv
-│   └── README.md
-└── README.md
-```
+| File | Description |
+|---|---|
+| [breast_cancer_classification.ipynb](./breast_cancer_classification.ipynb) | Complete machine learning implementation, visualizations, and evaluation |
+| [cancer.csv](./cancer.csv) | Breast cancer classification dataset |
 
 ## How to Run
 
-1. Clone the repository.
-2. Install the required Python libraries.
-3. Open the desired project folder.
-4. Open the Jupyter Notebook.
-5. Run the notebook cells sequentially.
+Install the required dependencies:
 
 ```bash
-git clone https://github.com/YunishaBasnet/machine-learning-projects.git
+pip install pandas numpy matplotlib seaborn scikit-learn jupyter
 ```
 
-```bash
-pip install pandas numpy matplotlib scikit-learn jupyter
-```
+Open the notebook from the project directory and execute all cells sequentially.
 
-## Learning Objectives
+## Limitations
 
-These projects demonstrate practical experience in building, optimizing, and evaluating machine learning models while applying reproducible workflows and appropriate validation techniques.
+- The dataset contains a relatively small number of samples.
+- The target classes are moderately imbalanced.
+- Three malignant cases were misclassified.
+- Performance has not been validated using independent external datasets.
+
+## Future Improvements
+
+- Compare KNN with Logistic Regression, Random Forest, and SVM.
+- Explore feature selection and dimensionality reduction.
+- Investigate methods to improve malignant-class recall.
+
+## Disclaimer
+
+This project is intended for educational and machine learning portfolio purposes only. It is not a clinically validated medical diagnostic tool.
 
 ## Author
 
 Yunisha Basnet
 
-B.S. in Computer Science
-
-Interested in Data Science, Data Analytics, and Machine Learning.
-
 [GitHub Profile](https://github.com/YunishaBasnet)
+
+[Return to Machine Learning Projects](../README.md)
