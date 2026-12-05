@@ -8,7 +8,7 @@ A collection of supervised machine learning projects demonstrating data analysis
 
 Binary classification using the K-Nearest Neighbors (KNN) algorithm to classify breast tumors.
 
-[View Project][Breast Cancer Classification](./breast_cancer_classification/)
+[View Project][[Breast Cancer Classification](./breast_cancer_classification/)](https://github.com/YunishaBasnet/machine-learning-projects/tree/main/breast_cancer_classification)
 
 
 ### 2. Handwritten Digit Recognition
