@@ -1,37 +1,104 @@
 # Machine Learning Projects
 
-A collection of supervised machine learning projects demonstrating exploratory data analysis, data preprocessing, model training, hyperparameter optimization, and performance evaluation using Python and Scikit-learn.
+A collection of machine learning projects demonstrating data preprocessing, exploratory data analysis, supervised learning, cross-validation, hyperparameter optimization, and model evaluation using Python and scikit-learn.
 
 ## Projects
 
 ### 1. Breast Cancer Classification
 
-A binary classification project using the K-Nearest Neighbors (KNN) algorithm to classify breast tumors.
+A supervised machine learning project focused on classifying breast tumors as malignant or benign using diagnostic features.
 
-[View Project](./breast_cancer_classification/)
-
-### 2. Handwritten Digit Recognition
-
-A multiclass classification project using Support Vector Machines (SVM) to recognize handwritten digits from 0 to 9.
-
-- Dataset: 1,797 samples
-- Five-fold cross-validation accuracy: 98.19% after tuning
-- Final test accuracy: 97.50%
-- Weighted F1-score: 97.49%
-
-[View Project](./handwritten-digit-recognition/)
-
-## Technical Skills Demonstrated
+**Key skills demonstrated:**
 
 - Exploratory data analysis
-- Data preprocessing and feature scaling
-- Supervised machine learning
-- Stratified train-test splitting
-- Cross-validation
+- Data preprocessing
+- Binary classification
+- Model training and evaluation
+- Classification performance analysis
+
+[View Breast Cancer Classification Project](https://github.com/YunishaBasnet/machine-learning-projects/tree/main/breast_cancer_classification)
+
+### 2. Handwritten Digit Recognition Using SVM
+
+A multiclass classification project that recognizes handwritten digits from 0 to 9 using Support Vector Machines (SVM).
+
+The project uses 1,797 samples with 64 pixel-based features and implements feature scaling, stratified train-test splitting, five-fold cross-validation, and hyperparameter tuning using GridSearchCV.
+
+**Model performance:**
+
+| Metric | Result |
+|---|---:|
+| Baseline CV Accuracy | 98.12% |
+| Tuned CV Accuracy | 98.19% |
+| Final Test Accuracy | 97.50% |
+| Weighted Precision | 97.59% |
+| Weighted Recall | 97.50% |
+| Weighted F1-Score | 97.49% |
+| Correct Predictions | 351 / 360 |
+
+**Key skills demonstrated:**
+
+- Multiclass classification
+- Support Vector Machines
+- Feature standardization
+- Machine learning pipelines
 - Hyperparameter optimization
-- Model evaluation and error analysis
-- Data visualization
+- Confusion matrix analysis
+- Misclassification analysis
 
-## Technologies
+[View Handwritten Digit Recognition Project](https://github.com/YunishaBasnet/machine-learning-projects/tree/main/handwritten-digit-recognition)
 
-Python, Pandas, NumPy, Matplotlib, Scikit-learn, Google Colab and Jupyter Notebook.
+## Technologies Used
+
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Scikit-learn
+- Jupyter Notebook
+- Google Colab
+
+## Repository Structure
+
+```text
+machine-learning-projects/
+├── breast_cancer_classification/
+│   ├── breast_cancer_classification.ipynb
+│   ├── cancer.csv
+│   └── README.md
+├── handwritten-digit-recognition/
+│   ├── handwritten_digit_recognition.ipynb
+│   ├── digits.csv
+│   └── README.md
+└── README.md
+```
+
+## How to Run
+
+1. Clone the repository.
+2. Install the required Python libraries.
+3. Open the desired project folder.
+4. Open the Jupyter Notebook.
+5. Run the notebook cells sequentially.
+
+```bash
+git clone https://github.com/YunishaBasnet/machine-learning-projects.git
+```
+
+```bash
+pip install pandas numpy matplotlib scikit-learn jupyter
+```
+
+## Learning Objectives
+
+These projects demonstrate practical experience in building, optimizing, and evaluating machine learning models while applying reproducible workflows and appropriate validation techniques.
+
+## Author
+
+Yunisha Basnet
+
+B.S. in Computer Science
+
+Interested in Data Science, Data Analytics, and Machine Learning.
+
+[GitHub Profile](https://github.com/YunishaBasnet)
