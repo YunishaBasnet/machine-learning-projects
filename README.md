@@ -8,7 +8,8 @@ A collection of supervised machine learning projects demonstrating data analysis
 
 Binary classification using the K-Nearest Neighbors (KNN) algorithm to classify breast tumors.
 
-[View Project](https://github.com/YunishaBasnet/machine-learning-projects/tree/main/breast_cancer_classification)
+[View Project][Breast Cancer Classification](./breast_cancer_classification/)
+
 
 ### 2. Handwritten Digit Recognition
 
@@ -19,8 +20,7 @@ Multiclass classification using Support Vector Machines (SVM) to recognize handw
 - Test accuracy: 97.50%
 - Weighted F1-score: 97.49%
 
-[View Project](https://github.com/YunishaBasnet/machine-learning-projects/tree/main/handwritten-digit-recognition)
-
+[View Project][Handwritten Digit Recognition](./handwritten-digit-recognition/) 
 ## Technical Skills
 
 - Exploratory data analysis
